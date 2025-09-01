@@ -1,0 +1,30 @@
+.rubrik{
+    font-size: 22px;
+    font-family: Arial;
+    color:lightblue ;
+    background-color:blue;
+}
+.rubbe{
+    color:lightblue;
+    background-color:blue;
+}
+.parag{
+    color:lime;
+    background-color: darkgreen;
+}
+.program{
+    color: red;
+    background-color: darkred;
+    text-align: center;
+}
+.kurs44{
+    text-align: right;
+}
+a{
+    text-decoration: none;
+}
+.ram{
+    border:red;
+    border-style: groove;
+    border-width: 5px;
+}
